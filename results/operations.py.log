@@ -1,0 +1,94 @@
+--- Time to Process 50000 Reviews ---
+Local (Ollama): 114.9 hours (4.8 days)
+Cloud (Claude): 43.7 hours
+--- Projected Bill for 50000 Reviews ---
+Total Input Cost:  $10.42
+Total Output Cost: $12.58
+TOTAL ESTIMATED:   $23.00
+
+--- MISSING VALUES: OLLAMA ---
+review_id                  0
+model_name                 0
+created_at                 0
+total_duration_ns          0
+load_duration_ns           0
+prompt_eval_duration_ns    0
+generation_duration_ns     0
+input_token_count          0
+output_token_count         0
+duration_sec               0
+dtype: int64
+
+--- MISSING VALUES: CLAUDE ---
+review_id        0
+model_name       0
+stop_reason      0
+duration_sec     0
+input_tokens     0
+output_tokens    0
+dtype: int64
+
+--- ERROR RATE ---
+Ollama failed runs: 0/50
+Ollama error rate: 0.00%
+Claude failed runs: 0/50
+Claude error rate: 0.00%
+
+--- SPEED COMPARISON ---
+Ollama average: 8.27 seconds
+Claude average: 3.15 seconds
+Ollama median: 7.40 seconds
+Claude median: 3.25 seconds
+Speed ratio: 2.63x
+Claude including waiting time: 46.50 hours
+Estimated time saved: 68.37 hours
+
+--- CLAUDE SONNET 5.5 COSTS ---
+Total Input Cost: $208.42
+Total Output Cost: $251.67
+TOTAL ESTIMATED: $460.09
+
+--- MESSAGE BATCHES API ---
+Haiku standard: $23.00
+Haiku batch: $11.50
+Haiku savings: $11.50
+Sonnet standard: $460.09
+Sonnet batch: $230.04
+Sonnet savings: $230.04
+
+--- GOOGLE GEMINI COSTS ---
+Total Input Cost: $10.42
+Total Output Cost: $10.07
+TOTAL ESTIMATED: $20.49
+
+--- OPENAI COSTS ---
+Total Input Cost: $10.42
+Total Output Cost: $12.58
+TOTAL ESTIMATED: $23.00
+
+--- TOTAL COST COMPARISON ---
+Claude Haiku 5.5: $23.00
+Claude Haiku 5.5 Batch: $11.50
+Claude Sonnet 5.5: $460.09
+Claude Sonnet 5.5 Batch: $230.04
+OpenAI GPT-6 Luna: $23.00
+Google Gemini 2.5 Flash-Lite: $20.49
+
+--- PROMPT OPTIMISATION ---
+Original average input tokens: 2084.2
+Optimised average input tokens: 1834.2
+Original total cost: $23.00
+Optimised total cost: $21.75
+Total savings: $1.25
+Percentage saved: 5.43%
+
+--- FINAL VERDICT ---
+Ollama error rate: 0.00%
+Claude error rate: 0.00%
+Ollama processing time: 114.86 hours
+Claude processing time: 46.50 hours
+Time saved: 68.37 hours
+Ollama API costs: $0.00
+Claude API costs: $23.00
+Claude Batch API costs: $11.50
+Cost per hour saved: $0.34

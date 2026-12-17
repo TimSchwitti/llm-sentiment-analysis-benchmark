@@ -1,0 +1,158 @@
+--- ACCURACY AND CONSISTENCY ---
+  aspect model    MAE  std_dev  compared_scores
+ overall local 0.2960   0.2364               50
+ overall cloud 0.1840   0.2084               50
+    food local 0.2444   0.3451               36
+    food cloud 0.2791   0.2858               43
+ service local 0.3238   0.4403               21
+ service cloud 0.3103   0.3320               29
+   price local 0.4667   0.0577                3
+   price cloud 0.2250   0.2630                4
+ambiance local 0.3250   0.3334               12
+ambiance cloud 0.3133   0.2615               15
+
+--- ERROR AUTOPSY REPORT: LOCAL ---
+Review ID: R033
+Aspect: service
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -1.0
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.60
+Cloud Error: 1.10
+------------------------------------------------------------
+Review ID: R012
+Aspect: food
+Review Text: <NA>
+Human Score: 0.8
+Local Score: -0.5
+Cloud Score: 0.0
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.30
+Cloud Error: 0.80
+------------------------------------------------------------
+Review ID: R037
+Aspect: food
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -0.5
+Cloud Score: 0.0
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.10
+Cloud Error: 0.60
+------------------------------------------------------------
+Review ID: R040
+Aspect: service
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -0.5
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.10
+Cloud Error: 1.10
+------------------------------------------------------------
+Review ID: R035
+Aspect: food
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -0.5
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.10
+Cloud Error: 1.10
+------------------------------------------------------------
+
+--- ERROR AUTOPSY REPORT: CLOUD ---
+Review ID: R033
+Aspect: service
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -1.0
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.60
+Cloud Error: 1.10
+------------------------------------------------------------
+Review ID: R040
+Aspect: service
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -0.5
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.10
+Cloud Error: 1.10
+------------------------------------------------------------
+Review ID: R035
+Aspect: food
+Review Text: <NA>
+Human Score: 0.6
+Local Score: -0.5
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.10
+Cloud Error: 1.10
+------------------------------------------------------------
+Review ID: R033
+Aspect: ambiance
+Review Text: <NA>
+Human Score: 0.5
+Local Score: -0.5
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: 1.00
+Cloud Error: 1.00
+------------------------------------------------------------
+Review ID: R004
+Aspect: food
+Review Text: <NA>
+Human Score: 0.4
+Local Score: nan
+Cloud Score: -0.5
+Local Quote: <NA>
+Cloud Quote: <NA>
+Local Error: nan
+Cloud Error: 0.90
+------------------------------------------------------------
+
+--- RECALL RESULTS ---
+  aspect model  total_labels  detected_aspects  missed_aspects  recall
+ overall local            50                50               0  1.0000
+ overall cloud            50                50               0  1.0000
+    food local            44                36               8  0.8182
+    food cloud            44                43               1  0.9773
+ service local            30                21               9  0.7000
+ service cloud            30                29               1  0.9667
+   price local             5                 3               2  0.6000
+   price cloud             5                 4               1  0.8000
+ambiance local            21                12               9  0.5714
+ambiance cloud            21                15               6  0.7143
+
+--- FINAL EVALUATION ---
+  aspect model    MAE  std_dev  compared_scores  total_labels  detected_aspects  missed_aspects  recall
+ overall local 0.2960   0.2364               50            50                50               0  1.0000
+ overall cloud 0.1840   0.2084               50            50                50               0  1.0000
+    food local 0.2444   0.3451               36            44                36               8  0.8182
+    food cloud 0.2791   0.2858               43            44                43               1  0.9773
+ service local 0.3238   0.4403               21            30                21               9  0.7000
+ service cloud 0.3103   0.3320               29            30                29               1  0.9667
+   price local 0.4667   0.0577                3             5                 3               2  0.6000
+   price cloud 0.2250   0.2630                4             5                 4               1  0.8000
+ambiance local 0.3250   0.3334               12            21                12               9  0.5714
+ambiance cloud 0.3133   0.2615               15            21                15               6  0.7143
+
+--- MODEL COMPARISON ---
+          MAE  std_dev  recall
+model                         
+cloud  0.2623   0.2701  0.8916
+local  0.3312   0.2826  0.7379
